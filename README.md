@@ -1,5 +1,8 @@
 # Awesome Old Games on Modern Displays [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+[![license](https://img.shields.io/github/license/bruno-gelb/awesome-old-games-modern-displays?color=orange)](LICENSE)
+[![build](https://img.shields.io/github/actions/workflow/status/bruno-gelb/awesome-old-games-modern-displays/awesome-lint.yml?branch=main&label=build)](https://github.com/bruno-gelb/awesome-old-games-modern-displays/actions/workflows/awesome-lint.yml?query=branch%3Amain)
+
 <p align="center">
   <a href="#m"><img src="media/majesty-2560x1080-ultrawide.png" width="1718" alt="Majesty Gold HD at 2560x1080 on a 21:9 ultrawide monitor, with a resolution mod"></a>
   <br>

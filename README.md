@@ -34,6 +34,7 @@ Know a patch or mod that should be here but isn't? Open a [pull request](#contri
 | Game                                                                     | Solutions                                                                                                                                          |
 | ------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Age of Empires II: The Age of Kings<br>Age of Empires II: The Conquerors | • [UserPatch](https://userpatch.aiscripters.net)<br>• [Age of Empires II: Definitive Edition](https://www.ageofempires.com/games/aoeiide/)         |
+| Albion                                                                   | • [Albion SR](https://github.com/M-HT/SR/releases/tag/albion_v1.8.2)                                                                               |
 | Arcanum: Of Steamworks and Magick Obscura                                | • [High Resolution Patch](https://terra-arcanum.com/drog/highres.html)<br>• [Arcanum Community Edition](https://github.com/alexbatalov/arcanum-ce) |
 
 ### B
@@ -149,6 +150,7 @@ Know a patch or mod that should be here but isn't? Open a [pull request](#contri
 | Game                                                   | Solutions                                                                                                              |
 | ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
 | Saints Row: The Third                                  | • [Saints Row: The Third cutscene fix](https://github.com/RoseTheFlower/UltrawideIndex/releases/tag/saintsrowtt)       |
+| Septerra Core: Legacy of the Creator                   | • [Septerra Core SR](https://github.com/M-HT/SR/releases/tag/septerra_v1.04.0.13)                                      |
 | Space Rangers                                          | • StarMind's Resolution Patch 1.5 in the PCGamingWiki files library: up to 1920×1080, but only some screens resize     |
 | Space Rangers 2: Dominators<br>Space Rangers 2: Reboot | • [Space Rangers HD: A War Apart](https://store.steampowered.com/app/214730/)                                          |
 | Star Wars: Bounty Hunter                               | • [Star Wars: Bounty Hunter cutscene FOV fix](https://github.com/RoseTheFlower/UltrawideIndex/releases/tag/starwarsbh) |
@@ -169,15 +171,16 @@ Know a patch or mod that should be here but isn't? Open a [pull request](#contri
 
 ### W
 
-| Game                                                            | Solutions                                                  |
-| --------------------------------------------------------------- | ---------------------------------------------------------- |
-| Warcraft III: Reign of Chaos<br>Warcraft III: The Frozen Throne | • [Warcraft III: Reforged](https://warcraft3.blizzard.com) |
+| Game                                                            | Solutions                                                                |
+| --------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| Warcraft: Orcs & Humans                                         | • [Warcraft SR](https://github.com/M-HT/SR/releases/tag/warcraft_v1.4.2) |
+| Warcraft III: Reign of Chaos<br>Warcraft III: The Frozen Throne | • [Warcraft III: Reforged](https://warcraft3.blizzard.com)               |
 
 ### X
 
-| Game                                                                    | Solutions                          |
-| ----------------------------------------------------------------------- | ---------------------------------- |
-| X-COM: Terror from the Deep<br>X-COM: UFO Defense<br>UFO: Enemy Unknown | • [OpenXcom](https://openxcom.org) |
+| Game                                                                    | Solutions                                                                                                 |
+| ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| X-COM: Terror from the Deep<br>X-COM: UFO Defense<br>UFO: Enemy Unknown | • [OpenXcom](https://openxcom.org)<br>• [X-COM SR](https://github.com/M-HT/SR/releases/tag/xcom12_v1.6.2) |
 
 ## 🧰 Generic solutions
 

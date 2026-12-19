@@ -46,11 +46,11 @@ Know a patch or mod that should be here but isn't? Open a [pull request](#contri
 
 ### C
 
-| Game                                                           | Solutions                                                                                                    |
-| -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| Caesar III                                                     | • [Julius](https://github.com/bvschaik/julius)<br>• [Augustus](https://github.com/Keriew/augustus)           |
-| Combat Wings: Battle of Britain                                | • [Combat Wings widescreen fix](https://github.com/RoseTheFlower/UltrawideIndex/releases/tag/combatwingsbob) |
-| Command & Conquer<br>Command & Conquer: Red Alert<br>Dune 2000 | • [OpenRA](https://www.openra.net)                                                                           |
+| Game                                                           | Solutions                                                                                                                                                                                                                                                                                            |
+| -------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Caesar III                                                     | • [Julius](https://github.com/bvschaik/julius)<br>• [Augustus](https://github.com/Keriew/augustus)                                                                                                                                                                                                   |
+| Combat Wings: Battle of Britain                                | • [Combat Wings widescreen fix](https://github.com/RoseTheFlower/UltrawideIndex/releases/tag/combatwingsbob)                                                                                                                                                                                         |
+| Command & Conquer<br>Command & Conquer: Red Alert<br>Dune 2000 | • [OpenRA](https://www.openra.net)<br>• [Command & Conquer Remastered Collection](https://store.steampowered.com/app/1213210/) (the official remaster of Command & Conquer and Red Alert, not Dune 2000: redrawn graphics in up to 4K, with a zoom; widescreen, but black bars on ultrawide screens) |
 
 ### D
 
